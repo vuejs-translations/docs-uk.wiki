@@ -10,4 +10,4 @@
 - component - компонент (чоловічий рід)
 - composable - компонований
 - watcher - спостерігач
-- template ref - посилання на шаблони
+- template ref - посилання шаблону
