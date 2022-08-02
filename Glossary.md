@@ -4,7 +4,7 @@
 - Compilation - компіляція
 - Minified - мінімізований
 - mount - монтувати/змонтувати
-- computed value - обчислювальне значення
+- computed value - обчислюване значення
 - emit - публікувати
 - expose - розкривати
 - component - компонент (чоловічий рід)
