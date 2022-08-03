@@ -1,1 +1,6 @@
-Welcome to the docs-next wiki!
+Welcome to the VueJS.org.ua documentation home page!
+
+## Contents
+
+
+[#Glossary](https://github.com/vuejsorgua/docs-next/wiki/Glossary)
