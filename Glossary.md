@@ -8,6 +8,13 @@
 - emit - публікувати
 - expose - розкривати
 - component - компонент (чоловічий рід)
-- composable - компонований
+- composable АРІ - композиційний АРІ
+- option API - опційний АРІ
+- composables - композиційні функції
 - watcher - спостерігач
+- listener - наглядач
+- computed ref - обчислювана референція
+- ref - референція
 - template ref - посилання шаблону
+- emit - випромінювати
+- emitter - випромінювач
