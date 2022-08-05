@@ -1,20 +1,22 @@
-- render - рендерити, відрендерити, рендерер, рендеринг.
-- debug - налагодження
-- module bundlers - комплектувальник модулів
-- compilation - компіляція
-- minified - мінімізований
-- mount - монтувати/змонтувати
-- computed value - обчислюване значення
-- expose - розкривати
 - component - компонент (чоловічий рід)
-- composable АРІ - композиційний АРІ
-- option API - опційний АРІ
-- composables - композиційні функції
-- watcher - спостерігач
-- listener - наглядач
 - computed ref - обчислювана референція
-- ref - референція
-- template ref - посилання шаблону
+- computed value - обчислюване значення
+- composable АРІ - композиційний АРІ
+- composables - композиційні функції
+- compilation - компіляція
+- debug - налагодження
 - emit - випромінювати
 - emitter - випромінювач
+- expose - розкривати
+- listener - наглядач
+- minified - мінімізований
+- module bundlers - комплектувальник модулів
+- mount - монтувати/змонтувати
+- option API - опційний АРІ
+- ref - референція
+- render - рендерити, відрендерити, рендерер, рендеринг.
+- template ref - посилання шаблону
 - truthy value - правдиве значення
+- watcher - спостерігач
+
+
