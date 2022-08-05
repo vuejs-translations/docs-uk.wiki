@@ -1,3 +1,4 @@
+- backend - бекенд
 - component - компонент (чоловічий рід)
 - computed ref - обчислювана референція
 - computed value - обчислюване значення
@@ -8,6 +9,7 @@
 - emit - випромінювати
 - emitter - випромінювач
 - expose - розкривати
+- frontend - фронтенд
 - listener - наглядач
 - minified - мінімізований
 - module bundlers - комплектувальник модулів
@@ -17,8 +19,10 @@
 - ref - референція
 - render - рендерити, відрендерити, рендерер, рендеринг.
 - template ref - посилання шаблону
+- tools - інструменти
 - truthy value - правдиве значення
 - try it in the Playground - спробуйте це в пісочниці
+- utilities - утиліти
 - watcher - спостерігач
 
 
