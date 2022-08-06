@@ -10,6 +10,7 @@
 - emitter - випромінювач
 - expose - розкривати
 - frontend - фронтенд
+- hooks - хуки
 - listener - наглядач
 - minified - мінімізований
 - module bundlers - комплектувальник модулів
