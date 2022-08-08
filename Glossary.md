@@ -1,5 +1,6 @@
 - backend - бекенд
 - basic usage - основне використання
+- bundler - комплектувальник
 - component - компонент (чоловічий рід)
 - computed ref - обчислювана референція
 - computed value - обчислюване значення
@@ -28,5 +29,7 @@
 - try it in the Playground - спробуйте це в пісочниці
 - utilities - утиліти
 - watcher - спостерігач
+- wrapper - обгортка, оболонка
+- wrapper component - компонент-обгортка
 
 
