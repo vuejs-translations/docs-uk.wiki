@@ -1,4 +1,5 @@
 - backend - бекенд
+- basic usage - базове використання
 - component - компонент (чоловічий рід)
 - computed ref - обчислювана референція
 - computed value - обчислюване значення
